@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Baseline data (generated file)
+data/baseline.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+test_folder/
+test.txt
